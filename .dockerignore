@@ -1,0 +1,22 @@
+# Git
+.git/
+.gitignore
+
+# Python cache and environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# VS Code
+.vscode/
+
+# Docker
+Dockerfile
+.dockerignore
+
+# OS generated files
+.DS_Store
+Thumbs.db
